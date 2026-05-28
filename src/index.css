@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@theme {
+  --color-primary: #1a0a00;
+  --color-secondary: #2d1200;
+  --color-accent: #c8702a;
+  --color-accent-light: #e8924a;
+  --color-gold: #d4a843;
+  --color-cream: #fdf6ec;
+  --color-bg-light: #f5ede0;
+  --color-bg-section: #f0e6d3;
+  --color-text: #1a0a00;
+  --color-muted: #8a6a50;
+
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-light);
+  color: var(--color-cream);
+}
+
+/* Hide scrollbar everywhere */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
